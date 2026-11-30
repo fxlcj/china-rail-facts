@@ -3,11 +3,11 @@
   "publisher": "Jiu's Sharing Station (jiunotes.top)",
   "homepage": "https://jiunotes.top/china-train-rules-fees-cheatsheet",
   "version": "2026.11",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "license": "CC BY 4.0",
   "citation": "Jiu's Sharing Station, \"China Train Rules & Fees Cheat Sheet\", checked 2026-11-05, https://jiunotes.top/china-train-rules-fees-cheatsheet",
   "note": "Every entry carries the official Chinese source that states it and the date it was last checked. Rules change without announcement; compare checked_on against your travel date.",
-  "count": 122,
+  "count": 126,
   "facts": [
     {
       "id": 1,
@@ -1944,6 +1944,74 @@
       "recheck_by": "2029-11-28",
       "added_from": "db-backfill",
       "db_fact_id": 595
+    },
+    {
+      "id": 123,
+      "topic": "change",
+      "claim_en": "Rescheduling itself charges no percentage of the fare; only the fare difference is settled. A rescheduling fee (5%, 15% or 40% of the lower of the two fares) applies only when moving to a train on a date after the ticketed travel date.",
+      "claim_zh": "改签本身不按票面价百分比收手续费，只补/退票价差额；但改签到「票面乘车日期次日及以后」的列车时另收改签费（24–48小时5%、24小时内15%、开车后40%，按改签前后较低票面价计）",
+      "value": "no change fee",
+      "unit": "refund fee only if cancelled",
+      "figure": "no change fee refund fee only if cancelled",
+      "source": {
+        "name": "China Railway 12306 – Ticket Purchase Notice (railway ticket rules)",
+        "url": "https://kyfw.12306.cn/mormhweb/zxdt/202401/t20240111_40579.html"
+      },
+      "checked_on": "2026-11-29",
+      "recheck_by": "2027-05-29",
+      "added_from": "db-backfill",
+      "db_fact_id": 12
+    },
+    {
+      "id": 124,
+      "topic": "change",
+      "claim_en": "Rescheduling window: free within the presale period if more than 48 hours before departure; under 48 hours, free only for trains on or before the ticketed date (5% or 15% fee for later dates); after departure, free same-day rebooking until 24:00 (40% fee for later dates). Tickets rescheduled after departure cannot be refunded.",
+      "claim_zh": "改签时间窗：开车前48小时以上可免费改签预售期内任意列车；不足48小时可免费改签到票面日期当日及以前，改次日及以后收5%或15%改签费；开车后当日24时前可免费改签当日其他列车，改次日及以后收40%改签费。开车后改签的车票不能退票。",
+      "value": "48h / same day",
+      "unit": "cut-offs",
+      "figure": "48h / same day cut-offs",
+      "source": {
+        "name": "China Railway 12306 – Ticket Purchase Notice (铁路旅客购票须知)",
+        "url": "https://kyfw.12306.cn/mormhweb/zxdt/202401/t20240111_40579.html"
+      },
+      "checked_on": "2026-11-29",
+      "recheck_by": "2027-05-29",
+      "added_from": "db-backfill",
+      "db_fact_id": 174
+    },
+    {
+      "id": 125,
+      "topic": "change",
+      "claim_en": "When rebooking to a later date, a fee of 5% (24-48h before departure), 15% (under 24h) or 40% (after departure) of the lower fare applies, rounded to the nearest 0.5 yuan.",
+      "claim_zh": "开车前不足48小时改签到票面乘车日期之后的列车，按改签前后较低票面价的5%（24-48小时）或15%（24小时内）核收改签费；开车后当日24时前改次日及以后按40%计，改签费以0.5元为最小单位。",
+      "value": "",
+      "unit": "",
+      "figure": "",
+      "source": {
+        "name": "中国铁路12306",
+        "url": "https://kyfw.12306.cn/mormhweb/zxdt/202401/t20240111_40579.html"
+      },
+      "checked_on": "2026-11-29",
+      "recheck_by": "2027-05-29",
+      "added_from": "db-backfill",
+      "db_fact_id": 695
+    },
+    {
+      "id": 126,
+      "topic": "change",
+      "claim_en": "The rescheduling-fee rules took effect on 15 January 2024 (China Railway announcement). Earlier claims that post-departure changes were limited to same-day trains and free of charge are obsolete.",
+      "claim_zh": "改签费规则自2024年1月15日起施行（12306《关于优化铁路车票改签规则的公告》）；此前「开车后只能改当日、改签不收费」的旧说法已作废。",
+      "value": "",
+      "unit": "",
+      "figure": "",
+      "source": {
+        "name": "中国铁路12306",
+        "url": "https://kyfw.12306.cn/mormhweb/zxdt/202401/t20240111_40579.html"
+      },
+      "checked_on": "2026-11-29",
+      "recheck_by": "2027-05-29",
+      "added_from": "db-backfill",
+      "db_fact_id": 696
     }
   ]
 }
