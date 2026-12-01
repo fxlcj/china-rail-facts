@@ -3,11 +3,11 @@
   "publisher": "Jiu's Sharing Station (jiunotes.top)",
   "homepage": "https://jiunotes.top/china-train-rules-fees-cheatsheet",
   "version": "2026.11",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "license": "CC BY 4.0",
   "citation": "Jiu's Sharing Station, \"China Train Rules & Fees Cheat Sheet\", checked 2026-11-05, https://jiunotes.top/china-train-rules-fees-cheatsheet",
   "note": "Every entry carries the official Chinese source that states it and the date it was last checked. Rules change without announcement; compare checked_on against your travel date.",
-  "count": 126,
+  "count": 128,
   "facts": [
     {
       "id": 1,
@@ -2012,6 +2012,40 @@
       "recheck_by": "2027-05-29",
       "added_from": "db-backfill",
       "db_fact_id": 696
+    },
+    {
+      "id": 127,
+      "topic": "price",
+      "claim_en": "In December 2025 China's CPI rose 0.8% year on year (food prices +1.1%, non-food prices +0.8%); for the full year 2025 CPI was flat with the previous year.",
+      "claim_zh": "2025年12月全国居民消费价格（CPI）同比上涨0.8%（食品价格上涨1.1%、非食品价格上涨0.8%）；2025年全年CPI与上年持平。",
+      "value": "0.8% YoY (Dec 2025); flat YoY (2025)",
+      "unit": "",
+      "figure": "0.8% YoY (Dec 2025); flat YoY (2025)",
+      "source": {
+        "name": "国家统计局 / 中国政府网",
+        "url": "https://www.gov.cn/lianbo/202601/content_7054329.htm"
+      },
+      "checked_on": "2026-11-30",
+      "recheck_by": "2027-05-30",
+      "added_from": "db-backfill",
+      "db_fact_id": 697
+    },
+    {
+      "id": 128,
+      "topic": "price",
+      "claim_en": "China's CPI covers 8 major categories and 268 basic classifications of goods and services, with prices collected from about 100,000 survey sites in 500-plus cities/counties across 31 provinces.",
+      "claim_zh": "中国CPI涵盖食品烟酒、衣着、居住等8大类、268个基本分类；数据来源于全国31个省（区、市）约500个市县、10万余家价格调查点。",
+      "value": "8 categories / 268 basic classifications; 31 provinces; ~500 cities/counties; 100,000+ survey sites",
+      "unit": "",
+      "figure": "8 categories / 268 basic classifications; 31 provinces; ~500 cities/counties; 100,000+ survey sites",
+      "source": {
+        "name": "国家统计局 / 中国政府网",
+        "url": "https://www.gov.cn/lianbo/202601/content_7054329.htm"
+      },
+      "checked_on": "2026-11-30",
+      "recheck_by": "2027-05-30",
+      "added_from": "db-backfill",
+      "db_fact_id": 698
     }
   ]
 }
