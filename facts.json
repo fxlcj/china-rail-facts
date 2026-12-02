@@ -3,11 +3,11 @@
   "publisher": "Jiu's Sharing Station (jiunotes.top)",
   "homepage": "https://jiunotes.top/china-train-rules-fees-cheatsheet",
   "version": "2026.11",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "license": "CC BY 4.0",
   "citation": "Jiu's Sharing Station, \"China Train Rules & Fees Cheat Sheet\", checked 2026-11-05, https://jiunotes.top/china-train-rules-fees-cheatsheet",
   "note": "Every entry carries the official Chinese source that states it and the date it was last checked. Rules change without announcement; compare checked_on against your travel date.",
-  "count": 128,
+  "count": 133,
   "facts": [
     {
       "id": 1,
@@ -2046,6 +2046,91 @@
       "recheck_by": "2027-05-30",
       "added_from": "db-backfill",
       "db_fact_id": 698
+    },
+    {
+      "id": 129,
+      "topic": "rail_rule",
+      "claim_en": "Why do \"hard sleeper as hard seat\", \"soft sleeper as soft seat\" and \"sleeper as second-class seat\" tickets exist? China Railway 12306 explains: to make full use of transport capacity and meet passenger demand, some trains use soft/hard sleepers as soft seats (second-class seats) or hard seats. It is a seating arrangement, NOT a separate ticket class.",
+      "claim_zh": "为什么有「硬卧代硬座」「软卧代软座」「卧代二等座」车票？铁路12306官方解释：为充分发挥铁路运输能力、满足旅客出行需求，部分列车的软、硬卧代作软座（二等座）、硬座使用。这是席位使用安排，不是独立票种。",
+      "value": "sleeper used as seat (hard sleeper as hard seat / soft sleeper as soft seat or second-class seat)",
+      "unit": "definition",
+      "figure": "sleeper used as seat (hard sleeper as hard seat / soft sleeper as soft seat or second-class seat) definition",
+      "source": {
+        "name": "中国铁路12306官网·铁路常识《为什么有\"硬卧代硬座\"和\"软卧代软座或二等座\"车票？》",
+        "url": "https://www.12306.cn/mormhweb/tlxx/201505/t20150512_16657.html"
+      },
+      "checked_on": "2026-12-01 14:00:00",
+      "recheck_by": "2027-06-01",
+      "added_from": "db-backfill",
+      "db_fact_id": 713
+    },
+    {
+      "id": 130,
+      "topic": "rail_rule",
+      "claim_en": "On hard-sleeper-as-hard-seat services, one lower berth is arranged as four seats (labelled A/B/C/D). This figure comes from a China Railway 12306 customer-service response reported by Jimu News (Oct 2026), not from an official regulation text.",
+      "claim_zh": "「硬卧代硬座」时，一个下铺安排 4 个座位（标号 A/B/C/D）。该数字来自 12306 客服回应（极目新闻 2026 年 10 月报道），非规章明文。",
+      "value": "4",
+      "unit": "seats per lower berth (hard sleeper as hard seat; 12306 customer-service account)",
+      "figure": "4 seats per lower berth (hard sleeper as hard seat; 12306 customer-service account)",
+      "source": {
+        "name": "12306客服回应·极目新闻采访（腾讯新闻转载，实测正文） Jimu News / Tencent News",
+        "url": "https://news.qq.com/rain/a/20261008A09M1P00"
+      },
+      "checked_on": "2026-12-01 14:00:00",
+      "recheck_by": "2027-06-01",
+      "added_from": "db-backfill",
+      "db_fact_id": 714
+    },
+    {
+      "id": 131,
+      "topic": "price",
+      "claim_en": "On hard-sleeper-as-hard-seat services, the fare is generally the same as an ordinary hard-seat ticket, and the ticket issued displays \"hard sleeper as hard seat\". Based on a China Railway 12306 customer-service response reported by Jimu News (Oct 2026); always check the fare shown at purchase time.",
+      "claim_zh": "「硬卧代硬座」票价一般与普通硬座相同，出票时会显示「硬卧代硬座」。来源为 12306 客服回应（极目新闻 2026 年 10 月报道转述），实际以购票页显示为准。",
+      "value": "fare generally same as ordinary hard seat",
+      "unit": "fare rule (12306 customer-service account)",
+      "figure": "fare generally same as ordinary hard seat fare rule (12306 customer-service account)",
+      "source": {
+        "name": "12306客服回应·极目新闻采访（腾讯新闻转载，实测正文） Jimu News / Tencent News",
+        "url": "https://news.qq.com/rain/a/20261008A09M1P00"
+      },
+      "checked_on": "2026-12-01 14:00:00",
+      "recheck_by": "2027-06-01",
+      "added_from": "db-backfill",
+      "db_fact_id": 715
+    },
+    {
+      "id": 132,
+      "topic": "rail_stat",
+      "claim_en": "The new sleeper EMU (entered service on D321, Beijing South-Shanghai, 14 Dec 2015) has a \"seat-sleeper dual-use\" design: lower berths are pull-out and can switch to seats, so the train runs as a sleeper at night and a seat car by day. 16-car formation, top speed 250 km/h; capacity 642 as sleeper, 908 as seat car.",
+      "claim_zh": "新型卧铺动车组（2015年12月14日 D321 次北京南—上海投入运营）具备「座卧两用」功能：下层卧铺为抽拉式结构，可灵活切换为座位，夜间按卧车、白天按座车运营。16辆编组、最高运营时速250公里；作卧车定员642人、作座车定员908人。",
+      "value": "lower berth pull-out convertible; 642 sleeper / 908 seat capacity; 16 cars; 250 km/h",
+      "unit": "rolling stock specification",
+      "figure": "lower berth pull-out convertible; 642 sleeper / 908 seat capacity; 16 cars; 250 km/h rolling stock specification",
+      "source": {
+        "name": "新华社 / 新华网《我国新型卧铺动车组投入运营 下层卧铺可坐卧两用》",
+        "url": "http://news.xinhuanet.com/politics/2015-12/15/c_128533349.htm"
+      },
+      "checked_on": "2026-12-02 00:00:00",
+      "recheck_by": "2027-06-01",
+      "added_from": "db-backfill",
+      "db_fact_id": 716
+    },
+    {
+      "id": 133,
+      "topic": "rail_rule",
+      "claim_en": "On sleeper-as-seat services, passengers sit on the lower berth; middle and upper berths are generally not used for sitting and can be used to store luggage. This reflects a China Railway 12306 customer-service response reported by Jimu News (Oct 2026), not a blanket rule for every train.",
+      "claim_zh": "「卧代座」时旅客坐在下铺，中铺和上铺一般不作为座位使用，可用于放置行李。此为 12306 客服回应（极目新闻 2026 年 10 月报道转述），并非所有车次的统一硬性规定。",
+      "value": "middle and upper berths generally not used as seats; may be used for luggage",
+      "unit": "berth use (12306 customer-service account)",
+      "figure": "middle and upper berths generally not used as seats; may be used for luggage berth use (12306 customer-service account)",
+      "source": {
+        "name": "12306客服回应·极目新闻采访（腾讯新闻转载，实测正文） Jimu News / Tencent News",
+        "url": "https://news.qq.com/rain/a/20261008A09M1P00"
+      },
+      "checked_on": "2026-12-01 14:00:00",
+      "recheck_by": "2027-06-01",
+      "added_from": "db-backfill",
+      "db_fact_id": 717
     }
   ]
 }
