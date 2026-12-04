@@ -3,11 +3,11 @@
   "publisher": "Jiu's Sharing Station (jiunotes.top)",
   "homepage": "https://jiunotes.top/china-train-rules-fees-cheatsheet",
   "version": "2026.12",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "license": "CC BY 4.0",
   "citation": "Jiu's Sharing Station, \"China Train Rules & Fees Cheat Sheet\", checked 2026-11-05, https://jiunotes.top/china-train-rules-fees-cheatsheet",
   "note": "Every entry carries the official Chinese source that states it and the date it was last checked. Rules change without announcement; compare checked_on against your travel date.",
-  "count": 135,
+  "count": 141,
   "facts": [
     {
       "id": 1,
@@ -2162,6 +2162,102 @@
       },
       "checked_on": "2026-12-02",
       "recheck_by": "2027-03-02",
+      "added_from": "article-sync"
+    },
+    {
+      "id": 136,
+      "topic": "booking",
+      "claim_en": "UNESCO — Old Town of Lijiang (inscribed 1997) ; Lijiang Municipal Government — the ¥50 old-town maintenance fee rule, in force from 1 August 2025; 12306 — train times and the 15-day presale.",
+      "claim_zh": "",
+      "value": "1997",
+      "unit": "",
+      "figure": "1997",
+      "source": {
+        "name": "www.lijiang.gov.cn",
+        "url": "https://www.lijiang.gov.cn/ljsrmzf/c102144/202506/96e4d59273624376ba90e55dca35bbf6.shtml"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-03-04",
+      "added_from": "article-sync"
+    },
+    {
+      "id": 137,
+      "topic": "refund",
+      "claim_en": "China Railway 12306 — ticketing, change and refund rules — the one-change-per-ticket rule, the same-day change window and the graduated refund schedule.",
+      "claim_zh": "",
+      "value": "12306",
+      "unit": "",
+      "figure": "12306",
+      "source": {
+        "name": "kyfw.12306.cn",
+        "url": "https://kyfw.12306.cn/otn/gonggao/help.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-03-04",
+      "added_from": "article-sync"
+    },
+    {
+      "id": 138,
+      "topic": "booking",
+      "claim_en": "China Railway 12306 — advance sale period and gate closing time — the 15-day advance sale window and the roughly 5-minute gate cut-off before departure.",
+      "claim_zh": "",
+      "value": "12306",
+      "unit": "",
+      "figure": "12306",
+      "source": {
+        "name": "www.12306.cn",
+        "url": "https://www.12306.cn/index/view/help/ticket.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-03-04",
+      "added_from": "article-sync"
+    },
+    {
+      "id": 139,
+      "topic": "luggage",
+      "claim_en": "China Railway 12306 — station entry and security — the real-name check, the 130 cm carry-on size cap and the 20 kg free allowance per adult.",
+      "claim_zh": "",
+      "value": "12306",
+      "unit": "",
+      "figure": "12306",
+      "source": {
+        "name": "www.12306.cn",
+        "url": "https://www.12306.cn/index/view/help/journey.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-03-04",
+      "added_from": "article-sync"
+    },
+    {
+      "id": 140,
+      "topic": "refund",
+      "claim_en": "China Railway 12306 — travel instructions — The change, refund and carriage rules that apply when a connection is missed.",
+      "claim_zh": "",
+      "value": "12306",
+      "unit": "",
+      "figure": "12306",
+      "source": {
+        "name": "mobile.12306.cn",
+        "url": "https://mobile.12306.cn/otsmobile/h5/otsbussiness/info/travelInstruction.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-03-04",
+      "added_from": "article-sync"
+    },
+    {
+      "id": 141,
+      "topic": "rail_rule",
+      "claim_en": "China Railway: rail passenger transport moves fully to electronic invoices from 1 October — the operator's announcement; State Taxation Administration: official interpretation — the rule and the 180-day window.",
+      "claim_zh": "",
+      "value": "1",
+      "unit": "",
+      "figure": "1",
+      "source": {
+        "name": "www.china-railway.com.cn",
+        "url": "http://www.china-railway.com.cn/xwzx/ywsl/202509/t20250909_148380.html"
+      },
+      "checked_on": "2026-12-04",
+      "recheck_by": "2027-03-04",
       "added_from": "article-sync"
     }
   ]

@@ -3,6 +3,10 @@
 Each entry records what changed and the date the official source was re-checked.
 A figure never changes without its `checked_on` date changing with it.
 
+## 2026-12-04 — incremental sync from published articles
+
+- 6 entries added from official-source sentences in newly published articles; 4 candidates skipped (unreachable/non-official/duplicate source).
+
 ## 2026-12-02 — incremental sync from published articles
 
 - 2 entries added from official-source sentences in newly published articles; 1 candidates skipped (unreachable/non-official/duplicate source).

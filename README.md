@@ -4,7 +4,7 @@ A reference for the China railway rules that foreign travelers most often get wr
 
 Every figure below carries **the official Chinese source that states it** and **the date it was last checked**. If you copy a number anywhere, copy the check date with it — that is what makes the number verifiable at all.
 
-- `facts.json` — the same 135 entries, machine-readable
+- `facts.json` — the same 141 entries, machine-readable
 - The human-readable version, with worked examples: <https://jiunotes.top/china-train-rules-fees-cheatsheet>
 - How entries are kept current: see [Maintenance](#maintenance)
 
@@ -157,6 +157,12 @@ The rules themselves are not secret — China Railway and the government portals
 | 133 | `rail_rule` | On sleeper-as-seat services, passengers sit on the lower berth; middle and upper berths are generally not used for sitting and can be used to store luggage. This reflects a China Railway 12306 customer-service response reported by Jimu News (Oct 2026), not a blanket rule for every train. | middle and upper berths generally not used as seats; may be used for luggage berth use (12306 customer-service account) | [12306客服回应·极目新闻采访（腾讯新闻转载，实测正文） Jimu News / Tencent News](https://news.qq.com/rain/a/20261008A09M1P00) | 2026-12-01 14:00:00 |
 | 134 | `refund` | China Railway 12306 — order and refund tips — covers the mistaken-purchase free-cancellation window, the once-per-day limit and the 180-day collection rule. | 12306 | [mobile.12306.cn](https://mobile.12306.cn/otsmobile/h5/otsbussiness/info/orderWarmTips.html?tabIndex=6) | 2026-12-02 |
 | 135 | `price` | The official ticketing site 12306 runs a page called "pending fare-top-up orders" (待补票订单) at pending fare-top-up orders on 12306. | 12306 | [www.12306.cn](https://www.12306.cn/view/compensate_ticket.html) | 2026-12-02 |
+| 136 | `booking` | UNESCO — Old Town of Lijiang (inscribed 1997) ; Lijiang Municipal Government — the ¥50 old-town maintenance fee rule, in force from 1 August 2025; 12306 — train times and the 15-day presale. | 1997 | [www.lijiang.gov.cn](https://www.lijiang.gov.cn/ljsrmzf/c102144/202506/96e4d59273624376ba90e55dca35bbf6.shtml) | 2026-12-04 |
+| 137 | `refund` | China Railway 12306 — ticketing, change and refund rules — the one-change-per-ticket rule, the same-day change window and the graduated refund schedule. | 12306 | [kyfw.12306.cn](https://kyfw.12306.cn/otn/gonggao/help.html) | 2026-12-04 |
+| 138 | `booking` | China Railway 12306 — advance sale period and gate closing time — the 15-day advance sale window and the roughly 5-minute gate cut-off before departure. | 12306 | [www.12306.cn](https://www.12306.cn/index/view/help/ticket.html) | 2026-12-04 |
+| 139 | `luggage` | China Railway 12306 — station entry and security — the real-name check, the 130 cm carry-on size cap and the 20 kg free allowance per adult. | 12306 | [www.12306.cn](https://www.12306.cn/index/view/help/journey.html) | 2026-12-04 |
+| 140 | `refund` | China Railway 12306 — travel instructions — The change, refund and carriage rules that apply when a connection is missed. | 12306 | [mobile.12306.cn](https://mobile.12306.cn/otsmobile/h5/otsbussiness/info/travelInstruction.html) | 2026-12-04 |
+| 141 | `rail_rule` | China Railway: rail passenger transport moves fully to electronic invoices from 1 October — the operator's announcement; State Taxation Administration: official interpretation — the rule and the 180-day window. | 1 | [www.china-railway.com.cn](http://www.china-railway.com.cn/xwzx/ywsl/202509/t20250909_148380.html) | 2026-12-04 |
 ## Notes on the trickier rules
 
 ### Ticket release window and purchase channels
