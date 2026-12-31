@@ -1948,11 +1948,11 @@
     {
       "id": 123,
       "topic": "change",
-      "claim_en": "Rescheduling itself charges no percentage of the fare; only the fare difference is settled. A rescheduling fee (5%, 15% or 40% of the lower of the two fares) applies only when moving to a train on a date after the ticketed travel date.",
-      "claim_zh": "改签本身不按票面价百分比收手续费，只补/退票价差额；但改签到「票面乘车日期次日及以后」的列车时另收改签费（24–48小时5%、24小时内15%、开车后40%，按改签前后较低票面价计）",
-      "value": "no change fee",
-      "unit": "refund fee only if cancelled",
-      "figure": "no change fee refund fee only if cancelled",
+      "claim_en": "A change made more than 48 hours before departure is free apart from the fare difference. Inside 48 hours, a change to a train dated on or before the ticketed travel date is free, while a later date inside the presale period carries a change fee of 5% (24-48 hours before departure) or 15% (under 24 hours) of the lower of the two fares. After departure, a change to the next day or later costs 40%.",
+      "claim_zh": "开车前 48 小时以上改签不收改签费，只结清票价差额；48 小时以内，改签到票面乘车日期当日及以前的列车不收费，改签到之后预售期内的列车按较低票面价的 5%（开车前 24–48 小时）或 15%（开车前不足 24 小时）核收；开车后改签到次日及以后按 40% 核收。",
+      "value": "0% >48h; 5%/15%/40% later date",
+      "unit": "change fee by window",
+      "figure": "0% >48h; 5%/15%/40% later date",
       "source": {
         "name": "China Railway 12306 – Ticket Purchase Notice (railway ticket rules)",
         "url": "https://kyfw.12306.cn/mormhweb/zxdt/202401/t20240111_40579.html"
