@@ -3,6 +3,17 @@
 Each entry records what changed and the date the official source was re-checked.
 A figure never changes without its `checked_on` date changing with it.
 
+## 2026-12-31 — DB backfill
+
+- 14 entries appended from the site's curated `verified_facts` (source URLs already re-checked at DB ingest). Append-only, deduped by claim+source.
+
+
+## 2026-12-31 — DB value sync (drift corrected)
+
+- #117 `price`: On China's high-speed rail, the published fare (公布票价) is the ceiling a… → On China's high-speed rail the published fare (公布票价) is the ceiling an… (DB checked 2026-12-27)
+- #125 `change`: When rebooking to a later date, a fee of 5% (24-48h before departure),… → Rebooking fee is charged in 0.5-yuan units; under Article 5(2) of the … (DB checked 2026-12-29)
+- Direction: DB `verified_facts` re-checked later than the repo row; DB is authoritative. Figures were silently stale here until now.
+
 ## 2026-12-04 — incremental sync from published articles
 
 - 6 entries added from official-source sentences in newly published articles; 4 candidates skipped (unreachable/non-official/duplicate source).

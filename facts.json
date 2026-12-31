@@ -3,11 +3,11 @@
   "publisher": "Jiu's Sharing Station (jiunotes.top)",
   "homepage": "https://jiunotes.top/china-train-rules-fees-cheatsheet",
   "version": "2026.12",
-  "updated": "2026-12-04",
+  "updated": "2026-12-31",
   "license": "CC BY 4.0",
   "citation": "Jiu's Sharing Station, \"China Train Rules & Fees Cheat Sheet\", checked 2026-11-05, https://jiunotes.top/china-train-rules-fees-cheatsheet",
   "note": "Every entry carries the official Chinese source that states it and the date it was last checked. Rules change without announcement; compare checked_on against your travel date.",
-  "count": 141,
+  "count": 155,
   "facts": [
     {
       "id": 1,
@@ -2259,6 +2259,244 @@
       "checked_on": "2026-12-04",
       "recheck_by": "2027-03-04",
       "added_from": "article-sync"
+    },
+    {
+      "id": 142,
+      "topic": "child",
+      "claim_en": "Child concession ticket: on conventional trains the seat, express and air-conditioning surcharges are 50% of the published fare, and a full-price sleeper published fare is charged when a berth is used; on EMU trains, 2nd class, 2nd-class package seat, multi-function seat and 1st class are 50% of the execution fare, premium 1st class, special class and business class 80%, and EMU sleepers 70%. Under the Railway Passenger Transport Price Rules effective 28 December 2026.",
+      "claim_zh": "儿童优惠票：普速旅客列车相应客票和加快票、空调票按公布票价的 50% 计算，使用卧铺时核收全价卧铺公布票价；动车组二等座、二等包座、多功能座、一等座按执行票价的 50% 计算，优选一等座、特等座、商务座按 80% 计算，动车组卧铺各席别按 70% 计算。依据 2026 年 12 月 28 日起施行的《铁路客运价格规则》第二十三条。",
+      "value": "50 / 80 / 70",
+      "unit": "% of fare by class (conventional 50 · EMU 50/80/70)",
+      "figure": "50 / 80 / 70 % of fare by class (conventional 50 · EMU 50/80/70)",
+      "source": {
+        "name": "中国国家铁路集团有限公司铁路客运价格规则（2026-12-28 施行）",
+        "url": "https://kyfw.12306.cn/otn/gonggao/deliveryPrice.html"
+      },
+      "checked_on": "2026-12-29",
+      "recheck_by": "2027-06-29",
+      "added_from": "db-backfill",
+      "db_fact_id": 4
+    },
+    {
+      "id": 143,
+      "topic": "refund",
+      "claim_en": "Refund fee is charged in 0.5-yuan units. Under Article 5(2) of the Railway Passenger Transport Price Rules (in force from 28 December 2026) the tail is handled as follows: a remainder under 0.25 yuan is dropped, 0.25 up to under 0.75 yuan counts as 0.5 yuan, and 0.75 yuan or more rounds up to 1 yuan. The minimum fee is 2 yuan; when the ticket price is under 2 yuan, the ticket price is charged.",
+      "claim_zh": "退票费以 0.5 元为最小计算单位。按 2026 年 12 月 28 日起施行的《铁路客运价格规则》第五条（二）的尾数处理规则：不足 0.25 元舍去、0.25 元及以上进为 0.5 元；超过 0.5 元不足 1 元时，不足 0.75 元计为 0.5 元、0.75 元及以上进为 1 元。最低按 2 元计收；车票票面价格不足 2 元时按票面价格计收。",
+      "value": "2",
+      "unit": "CNY minimum",
+      "figure": "2 CNY minimum",
+      "source": {
+        "name": "中国国家铁路集团有限公司铁路客运价格规则（2026-12-28 施行）",
+        "url": "https://kyfw.12306.cn/otn/gonggao/deliveryPrice.html"
+      },
+      "checked_on": "2026-12-29",
+      "recheck_by": "2027-02-28",
+      "added_from": "db-backfill",
+      "db_fact_id": 10
+    },
+    {
+      "id": 144,
+      "topic": "change",
+      "claim_en": "A change made more than 48 hours before departure is free apart from the fare difference. Inside 48 hours, a change to a train dated on or before the ticketed travel date is free, while a later date inside the presale period carries a change fee of 5% (24-48 hours before departure) or 15% (under 24 hours) of the lower of the two fares. After departure, a change to the next day or later costs 40%.",
+      "claim_zh": "开车前 48 小时以上改签不收改签费，只结清票价差额；48 小时以内，改签到票面乘车日期当日及以前的列车不收费，改签到之后预售期内的列车按较低票面价的 5%（开车前 24–48 小时）或 15%（开车前不足 24 小时）核收；开车后改签到次日及以后按 40% 核收。",
+      "value": "0% >48h; 5%/15%/40% later date",
+      "unit": "change fee by window",
+      "figure": "0% >48h; 5%/15%/40% later date change fee by window",
+      "source": {
+        "name": "China Railway 12306 – Ticket Purchase Notice (railway ticket rules)",
+        "url": "https://kyfw.12306.cn/mormhweb/zxdt/202401/t20240111_40579.html"
+      },
+      "checked_on": "2026-11-29",
+      "recheck_by": "2027-05-29",
+      "added_from": "db-backfill",
+      "db_fact_id": 12
+    },
+    {
+      "id": 145,
+      "topic": "price",
+      "claim_en": "On China's high-speed rail the published fare (公布票价) is the ceiling and the fare actually charged (执行票价) floats below it. On the Chongqing-Wanzhou section of the Zhengzhou-Chongqing high-speed line, a flexible pricing mechanism took effect on 20 May 2022: execution fares run from 66.8% of the published fare (6.68 折) up to the published fare, in tiers that vary by season, date, time band and class. The fare for any station pair is the one shown on 12306 at the time of purchase.",
+      "claim_zh": "中国高铁实行\"公布票价\"为上限、\"执行票价\"浮动的灵活定价机制。以郑渝高铁渝万段为例，站间执行票价以公布票价为上限、6.68折为下限，按季节、日期、时段、席别等因素设多档次浮动；具体执行票价以购票时12306公布为准。",
+      "value": "published fare ceiling; 66.8% floor (6.68 折)",
+      "unit": "",
+      "figure": "published fare ceiling; 66.8% floor (6.68 折)",
+      "source": {
+        "name": "China Railway 12306 — notice on optimising published fares of the Chongqing-Wanzhou section of the Zhengzhou-Chongqing HSR (2022-04-16)",
+        "url": "https://www.12306.cn/mormhweb/zxdt/202204/t20220416_37260.html"
+      },
+      "checked_on": "2026-12-27",
+      "recheck_by": "2028-12-31",
+      "added_from": "db-backfill",
+      "db_fact_id": 580
+    },
+    {
+      "id": 146,
+      "topic": "change",
+      "claim_en": "Rebooking fee is charged in 0.5-yuan units; under Article 5(2) of the Railway Passenger Transport Price Rules (in force from 28 December 2026): a remainder under 0.25 yuan is dropped, 0.25 up to under 0.75 yuan counts as 0.5 yuan, and 0.75 yuan or more rounds up to 1 yuan. The fee is 5% (24-48 hours before departure), 15% (under 24 hours) or 40% (after departure, rebooked to the next day or later before 24:00) of the lower of the two fares; rebooking to the same travel date or an earlier one is free.",
+      "claim_zh": "改签费以 0.5 元为最小计算单位，尾数按《铁路客运价格规则》第五条（二）处理：不足 0.25 元舍去、0.25 元及以上进为 0.5 元；超过 0.5 元不足 1 元时，不足 0.75 元计为 0.5 元、0.75 元及以上进为 1 元。改签费按改签前后较低票面价的 5%（开车前 24–48 小时）、15%（开车前不足 24 小时）或 40%（开车后当日 24 时前改签次日及以后）核收；改签至票面乘车日期当日或以前不收费。",
+      "value": "",
+      "unit": "",
+      "figure": "",
+      "source": {
+        "name": "中国国家铁路集团有限公司铁路客运价格规则（2026-12-28 施行）",
+        "url": "https://kyfw.12306.cn/otn/gonggao/deliveryPrice.html"
+      },
+      "checked_on": "2026-12-29",
+      "recheck_by": "2027-05-29",
+      "added_from": "db-backfill",
+      "db_fact_id": 695
+    },
+    {
+      "id": 147,
+      "topic": "change",
+      "claim_en": "China Railway 12306 permits one change per ticket: more than 48 hours before departure you may switch to any train in the presale period at no change fee; inside 48 hours, a change to a train dated on or before the ticketed travel date is free, while a later date inside the presale period costs 5% (24-48 hours before departure) or 15% (under 24 hours) of the lower of the two fares; after departure, until 24:00 that day, another train on the same day is free and a train on the next day or later costs 40%. A ticket changed after departure cannot be refunded.",
+      "claim_zh": "中国铁路 12306 每张车票可改签一次：开车前 48 小时以上可改签预售期内任意列车，不收改签费；48 小时以内，改签到票面乘车日期当日及以前的列车不收费，改签到之后预售期内的列车按较低票面价的 5%（开车前 24–48 小时）或 15%（开车前不足 24 小时）核收；开车后至当日 24 时前，改签当日其他列车不收费，改签次日至预售期内列车按 40% 核收。开车后改签的车票不办理退票。",
+      "value": "1 change; fee 0-40%",
+      "unit": "",
+      "figure": "1 change; fee 0-40%",
+      "source": {
+        "name": "kyfw.12306.cn",
+        "url": "https://kyfw.12306.cn/mormhweb/zxdt/202401/t20240111_40579.html"
+      },
+      "checked_on": "2026-12-29",
+      "recheck_by": "2027-02-11",
+      "added_from": "db-backfill",
+      "db_fact_id": 862
+    },
+    {
+      "id": 148,
+      "topic": "change",
+      "claim_en": "Change windows: more than 48 hours before departure you can move your ticket to any train in the presale period at no change fee. Inside 48 hours, a change to a train dated on or before the ticketed travel date is free; a change to a later date inside the presale period costs 5% (24-48 hours before departure) or 15% (under 24 hours) of the lower of the two fares. After the train has left, until 24:00 that day, you can change to another train on the same day for free, or to a train on the next day or later for 40%. A ticket changed after departure cannot be refunded.",
+      "claim_zh": "改签窗口：开车前 48 小时以上，可免费改签到预售期内的任意列车；48 小时以内，改签到票面乘车日期当日及以前不收费，改签到之后预售期内的列车按较低票面价收 5%（开车前 24–48 小时）或 15%（开车前不足 24 小时）；开车后至当日 24 时前，改签当日其他列车不收费，改签次日及以后按 40%。开车后改签的车票不办理退票。",
+      "value": "48h / later-date 5%-15%-40%",
+      "unit": "cut-offs",
+      "figure": "48h / later-date 5%-15%-40% cut-offs",
+      "source": {
+        "name": "China Railway 12306 – Ticket Purchase Notice (铁路旅客购票须知)",
+        "url": "https://kyfw.12306.cn/mormhweb/zxdt/202401/t20240111_40579.html"
+      },
+      "checked_on": "2026-12-29",
+      "recheck_by": "2027-02-13",
+      "added_from": "db-backfill",
+      "db_fact_id": 863
+    },
+    {
+      "id": 149,
+      "topic": "rail_rule",
+      "claim_en": "China Railway 12306 sets ticket release times per departure station, spread across 41 slots between 08:00 and 18:00 Beijing time (Beijing West 08:00, Beijing South 12:45, Shanghai Hongqiao 13:45)",
+      "claim_zh": "12306 车票起售时间按出发站设定，8:00–18:00 之间分 41 个时间点（北京西 8:00、北京南 12:45、上海虹桥 13:45）",
+      "value": "41 slots",
+      "unit": "release times 08:00-18:00",
+      "figure": "41 slots release times 08:00-18:00",
+      "source": {
+        "name": "China Railway 12306",
+        "url": "https://www.12306.cn/mormhweb/zxdt/201411/t20141126_2316.html"
+      },
+      "checked_on": "2026-12-31",
+      "recheck_by": "2027-06-25",
+      "added_from": "db-backfill",
+      "db_fact_id": 9002
+    },
+    {
+      "id": 150,
+      "topic": "rail_rule",
+      "claim_en": "On the 12306.cn English website, only valid foreign passports usable under the relevant regulations are accepted as ID documents.",
+      "claim_zh": "12306 英文网站只接受按规定可用的有效外国护照。",
+      "value": "foreign passport only",
+      "unit": "accepted ID on 12306 English site",
+      "figure": "foreign passport only accepted ID on 12306 English site",
+      "source": {
+        "name": "中国铁路 12306 英文站 · FAQ",
+        "url": "https://www.12306.cn/en/faq.html"
+      },
+      "checked_on": "2026-12-23",
+      "recheck_by": "2027-06-23",
+      "added_from": "db-backfill",
+      "db_fact_id": 9024
+    },
+    {
+      "id": 151,
+      "topic": "rail_rule",
+      "claim_en": "The 12306 website provides information query and ticket refund services 24 hours a day, but ticket sales and endorsement run from 5:00 to 1:00 the next day (5:00 to 23:30 on Tuesdays).",
+      "claim_zh": "12306 网站提供 24 小时信息查询和退票服务，但售票与改签服务时间为 5:00 至次日 1:00（周二为 5:00 至 23:30）。",
+      "value": "5:00 to 1:00 next day (5:00-23:30 Tuesday)",
+      "unit": "sales window",
+      "figure": "5:00 to 1:00 next day (5:00-23:30 Tuesday) sales window",
+      "source": {
+        "name": "中国铁路 12306 英文站 · FAQ",
+        "url": "https://www.12306.cn/en/faq.html"
+      },
+      "checked_on": "2026-12-23",
+      "recheck_by": "2027-06-23",
+      "added_from": "db-backfill",
+      "db_fact_id": 9026
+    },
+    {
+      "id": 152,
+      "topic": "rail_rule",
+      "claim_en": "Endorsement changes only the date of travel, the train number or the seat (berth); the departure and arrival stations cannot be changed except for stations in the same city. Changing the arrival station is a separate service that must be requested 48 hours before departure, and once changed no other change (including date, train number or seat class) is allowed.",
+      "claim_zh": "改签只能变更乘车日期、车次或席位，出发站与到达站不能变更（同城车站除外）；变更到达站属于另一项服务，须在开车前 48 小时提出申请，且变更后不得再办理其他变更（含日期、车次、席位）。",
+      "value": "endorsement keeps the stations; change of destination is separate",
+      "unit": "endorsement scope",
+      "figure": "endorsement keeps the stations; change of destination is separate endorsement scope",
+      "source": {
+        "name": "中国铁路 12306 英文站 · FAQ",
+        "url": "https://www.12306.cn/en/faq.html"
+      },
+      "checked_on": "2026-12-23",
+      "recheck_by": "2027-06-23",
+      "added_from": "db-backfill",
+      "db_fact_id": 9028
+    },
+    {
+      "id": 153,
+      "topic": "rail_rule",
+      "claim_en": "A passenger can change their ticket once; the fee depends on how far ahead of departure the change is made, ranging from no fee (more than 48 hours before departure, or 24 to 48 hours before departure when switching to a train that departs before 24:00 of the original travel date) to 40% of the lower fare (changing to a next-day or later train after the train has departed).",
+      "claim_zh": "一张车票只能改签一次，费用按距开车时间分档：开车前 48 小时以上改签、或开车前 24 至 48 小时改签至原乘车日期 24:00 前发车的列车，不收改签费；开车后改签次日及以后列车，按较低票价的 40% 核收。",
+      "value": "one change per ticket, fee 0 to 40%",
+      "unit": "endorsement frequency and fee",
+      "figure": "one change per ticket, fee 0 to 40% endorsement frequency and fee",
+      "source": {
+        "name": "中国铁路 12306 英文站 · FAQ",
+        "url": "https://www.12306.cn/en/faq.html"
+      },
+      "checked_on": "2026-12-23",
+      "recheck_by": "2027-06-23",
+      "added_from": "db-backfill",
+      "db_fact_id": 9029
+    },
+    {
+      "id": 154,
+      "topic": "rail_rule",
+      "claim_en": "From 1 January 2023, children boarding with adults are booked a discount child ticket if they are over 6 and under 14 years old, and a full-price ticket if over 14; each adult holding a paid ticket may bring one child under 6 on a free child ticket with no reserved seat, and any further child must travel on a discount child ticket.",
+      "claim_zh": "自 2023 年 1 月 1 日起，与成人同行的儿童，6 周岁以上、14 周岁以下的购买儿童优惠票，14 周岁以上的购买全价票；每一名持票成年人可免费携带一名 6 周岁以下、不单独占用席位的儿童乘车，超过一名时其余儿童应购买儿童优惠票。",
+      "value": "age-based from 1 Jan 2023, one free child per adult",
+      "unit": "child ticket rule",
+      "figure": "age-based from 1 Jan 2023, one free child per adult child ticket rule",
+      "source": {
+        "name": "中国铁路 12306 英文站 · FAQ",
+        "url": "https://www.12306.cn/en/faq.html"
+      },
+      "checked_on": "2026-12-23",
+      "recheck_by": "2027-06-23",
+      "added_from": "db-backfill",
+      "db_fact_id": 9030
+    },
+    {
+      "id": 155,
+      "topic": "rail_rule",
+      "claim_en": "Minimum chargeable mileage for a passenger fare: on conventional trains, hard-seat or soft-seat tickets 20 km, air-conditioning surcharge 20 km, express surcharge 100 km, sleeper ticket 400 km; on EMU trains, 2nd class, multi-function class, 1st class, premium 1st class and special class 20 km, business class 100 km, and 2nd-class sleeper, 1st-class sleeper, EMU sleeper and premium sleeper 400 km.",
+      "claim_zh": "计算旅客票价的起码里程：普速旅客列车硬座、软座客票 20 千米，空调票 20 千米，加快票 100 千米，卧铺票 400 千米；动车组旅客列车二等座、多功能座、一等座、优选一等座、特等座等 20 千米，商务座 100 千米，二等卧、一等卧、动卧、高级动卧等 400 千米。",
+      "value": "20 / 100 / 400",
+      "unit": "km minimum by ticket type",
+      "figure": "20 / 100 / 400 km minimum by ticket type",
+      "source": {
+        "name": "中国国家铁路集团有限公司铁路客运价格规则（2026-12-28 施行） 第二十二条",
+        "url": "https://kyfw.12306.cn/otn/gonggao/deliveryPrice.html"
+      },
+      "checked_on": "2026-12-29",
+      "recheck_by": "2027-06-29",
+      "added_from": "db-backfill",
+      "db_fact_id": 9034
     }
   ]
 }
