@@ -1590,7 +1590,7 @@
       "checked_on": "2026-11-25",
       "recheck_by": "2027-05-25",
       "added_from": "db-backfill",
-      "db_fact_id": 343
+      "db_fact_id": 866
     },
     {
       "id": 102,
@@ -1607,7 +1607,7 @@
       "checked_on": "2026-11-25",
       "recheck_by": "2027-05-25",
       "added_from": "db-backfill",
-      "db_fact_id": 344
+      "db_fact_id": 867
     },
     {
       "id": 103,
