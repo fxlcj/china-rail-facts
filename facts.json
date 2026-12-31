@@ -1846,16 +1846,16 @@
     {
       "id": 117,
       "topic": "price",
-      "claim_en": "On China's high-speed rail, the published fare (公布票价) is the ceiling and the actual execution fare (执行票价) floats below it. On the Zhengzhou-Chongqing HSR Chongqing-Wanzhou section, execution fares range from 6.68-fold (30% of published) to the published fare, with multiple tiers varying by season, date, time and class.",
+      "claim_en": "On China's high-speed rail the published fare (公布票价) is the ceiling and the fare actually charged (执行票价) floats below it. On the Chongqing-Wanzhou section of the Zhengzhou-Chongqing high-speed line, a flexible pricing mechanism took effect on 20 May 2022: execution fares run from 66.8% of the published fare (6.68 折) up to the published fare, in tiers that vary by season, date, time band and class. The fare for any station pair is the one shown on 12306 at the time of purchase.",
       "claim_zh": "中国高铁实行\"公布票价\"为上限、\"执行票价\"浮动的灵活定价机制。以郑渝高铁渝万段为例，站间执行票价以公布票价为上限、6.68折为下限，按季节、日期、时段、席别等因素设多档次浮动；具体执行票价以购票时12306公布为准。",
-      "value": "published fare ceiling; 6.68-fold floor",
+      "value": "published fare ceiling; 66.8% floor (6.68 折)",
       "unit": "",
-      "figure": "published fare ceiling; 6.68-fold floor",
+      "figure": "published fare ceiling; 66.8% floor (6.68 折)",
       "source": {
         "name": "China Railway 12306 — notice on optimising published fares of the Chongqing-Wanzhou section of the Zhengzhou-Chongqing HSR (2022-04-16)",
         "url": "https://www.12306.cn/mormhweb/zxdt/202204/t20220416_37260.html"
       },
-      "checked_on": "2022-04-16",
+      "checked_on": "2026-12-27",
       "recheck_by": "2028-12-31",
       "added_from": "db-backfill",
       "db_fact_id": 580
@@ -1982,16 +1982,16 @@
     {
       "id": 125,
       "topic": "change",
-      "claim_en": "When rebooking to a later date, a fee of 5% (24-48h before departure), 15% (under 24h) or 40% (after departure) of the lower fare applies, rounded to the nearest 0.5 yuan.",
-      "claim_zh": "开车前不足48小时改签到票面乘车日期之后的列车，按改签前后较低票面价的5%（24-48小时）或15%（24小时内）核收改签费；开车后当日24时前改次日及以后按40%计，改签费以0.5元为最小单位。",
+      "claim_en": "Rebooking fee is charged in 0.5-yuan units; under Article 5(2) of the Railway Passenger Transport Price Rules (in force from 28 December 2026): a remainder under 0.25 yuan is dropped, 0.25 up to under 0.75 yuan counts as 0.5 yuan, and 0.75 yuan or more rounds up to 1 yuan. The fee is 5% (24-48 hours before departure), 15% (under 24 hours) or 40% (after departure, rebooked to the next day or later before 24:00) of the lower of the two fares; rebooking to the same travel date or an earlier one is free.",
+      "claim_zh": "改签费以 0.5 元为最小计算单位，尾数按《铁路客运价格规则》第五条（二）处理：不足 0.25 元舍去、0.25 元及以上进为 0.5 元；超过 0.5 元不足 1 元时，不足 0.75 元计为 0.5 元、0.75 元及以上进为 1 元。改签费按改签前后较低票面价的 5%（开车前 24–48 小时）、15%（开车前不足 24 小时）或 40%（开车后当日 24 时前改签次日及以后）核收；改签至票面乘车日期当日或以前不收费。",
       "value": "",
       "unit": "",
       "figure": "",
       "source": {
-        "name": "中国铁路12306",
-        "url": "https://kyfw.12306.cn/mormhweb/zxdt/202401/t20240111_40579.html"
+        "name": "中国国家铁路集团有限公司铁路客运价格规则（2026-12-28 施行）",
+        "url": "https://kyfw.12306.cn/otn/gonggao/deliveryPrice.html"
       },
-      "checked_on": "2026-11-29",
+      "checked_on": "2026-12-29",
       "recheck_by": "2027-05-29",
       "added_from": "db-backfill",
       "db_fact_id": 695
