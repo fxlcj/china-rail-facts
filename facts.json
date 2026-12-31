@@ -7,7 +7,7 @@
   "license": "CC BY 4.0",
   "citation": "Jiu's Sharing Station, \"China Train Rules & Fees Cheat Sheet\", checked 2026-11-05, https://jiunotes.top/china-train-rules-fees-cheatsheet",
   "note": "Every entry carries the official Chinese source that states it and the date it was last checked. Rules change without announcement; compare checked_on against your travel date.",
-  "count": 155,
+  "count": 157,
   "facts": [
     {
       "id": 1,
@@ -2497,6 +2497,40 @@
       "recheck_by": "2027-06-29",
       "added_from": "db-backfill",
       "db_fact_id": 9034
+    },
+    {
+      "id": 156,
+      "topic": "rail_stats",
+      "claim_en": "China had 50,000 km of high-speed railway in operation at the end of 2025, out of 165,000 km of railway in total; 3,109 km of new line opened during 2025, of which 2,862 km was high-speed",
+      "claim_zh": "国家铁路局《2025年铁道统计公报》：2025 年底全国铁路营业里程 16.5 万公里，其中高铁 5.0 万公里；2025 年投产新线 3109 公里，其中高铁 2862 公里",
+      "value": "50,000 km",
+      "unit": "high-speed operating mileage (end 2025)",
+      "figure": "50,000 km high-speed operating mileage (end 2025)",
+      "source": {
+        "name": "National Railway Administration",
+        "url": "https://www.nra.gov.cn/xwzx/xwxx/xwlb/202605/t20260529_351348.shtml"
+      },
+      "checked_on": "2026-12-22",
+      "recheck_by": "2027-06-22",
+      "added_from": "db-backfill",
+      "db_fact_id": 9001
+    },
+    {
+      "id": 157,
+      "topic": "rail_plan",
+      "claim_en": "The 2016 Medium and Long Term Railway Network Plan sets out 16 high-speed main corridors — 8 vertical and 8 horizontal — with a combined length of about 45,000 km",
+      "claim_zh": "《中长期铁路网规划》（2016，发改基础〔2016〕1536号）提出「八纵八横」高速铁路主通道共 16 条（8 纵 + 8 横），总里程约 4.5 万公里",
+      "value": "16 corridors / ~45,000 km",
+      "unit": "planned high-speed main corridors",
+      "figure": "16 corridors / ~45,000 km planned high-speed main corridors",
+      "source": {
+        "name": "National Development and Reform Commission",
+        "url": "https://www.ndrc.gov.cn/fggz/fzzlgh/gjfzgh/202112/t20211224_1309311.html"
+      },
+      "checked_on": "2026-12-22",
+      "recheck_by": "2028-12-22",
+      "added_from": "db-backfill",
+      "db_fact_id": 9003
     }
   ]
 }

@@ -3,6 +3,10 @@
 Each entry records what changed and the date the official source was re-checked.
 A figure never changes without its `checked_on` date changing with it.
 
+## 2026-12-31 — DB backfill
+
+- 2 entries appended from the site's curated `verified_facts` (source URLs already re-checked at DB ingest). Append-only, deduped by claim+source.
+
 ## 2026-12-31 — orphan pointer repaired
 
 - #101 and #102 still carried `db_fact_id` 343 and 344, which no longer exist in the source database. Their wording matches the current rows 866 and 867 exactly, so the pointers were re-pointed to those rows. Claims and figures unchanged.
